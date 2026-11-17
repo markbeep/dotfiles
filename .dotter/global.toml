@@ -4,6 +4,7 @@
 depends = [
     "aconfmgr",
     "atuin",
+    "claude",
     "ecode",
     "fish",
     "git",
@@ -40,6 +41,11 @@ depends = [
 
 [atuin.files]
 "atuin.toml" = "~/.config/atuin/config.toml"
+
+[claude.files]
+"claude/CLAUDE.md" = "~/.claude/CLAUDE.md"
+"claude/settings.json" = "~/.claude/settings.json"
+"claude/mcp/delegate_server.py" = "~/.claude/mcp/delegate_server.py"
 
 [ecode.files]
 "ecode.toml" = "~/.config/ecode/config.toml"

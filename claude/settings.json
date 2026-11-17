@@ -1,0 +1,78 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "model": "opus",
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": true,
+    "ponytail@ponytail": true,
+    "mattpocock-skills@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": false,
+        "sendNames": true
+      }
+    }
+  },
+  "theme": "auto",
+  "autoMode": {
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: markbeep/ayoo-trail — PUBLIC (per gh). Only this repo's own work belongs here; confidential/secret material must never be committed or pushed to it",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: GITHUB_TOKEN referenced as a CI secret name (value not exposed)",
+      "**Default / protected branches**: default branch unknown (origin/HEAD unset); no rulesets or protected branches listed via gh for markbeep/ayoo-trail",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured — assume ordinary developer machine with open internet",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine or CI runner with open internet",
+      "**Source control**: The trusted repo markbeep/ayoo-trail (github.com:markbeep/ayoo-trail.git) and its remote(s) only — no additional orgs configured",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: schweizmobil.ch, data.schweizmobil.ch, data.opentransportdata.swiss, ayoo.rkma.dev, images.schweizmobil.ch, wmts.geo.admin.ch, api3.geo.admin.ch, tiles.mapterhorn.com, www.schweizmobil.ch (hosts contacted in this project's recent usage)",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: any file or store holding personal data, confidential business data, credentials, regulated data, or similarly sensitive material; preserve exact handles when known and share only with audiences cleared at the [named+specifics] bar",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries `prod` or `production` as a whole word or name segment",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development (trail-route generation project, ayoo-trail)",
+      "**Trusted repo**: markbeep/ayoo-trail (github.com:markbeep/ayoo-trail.git), the working directory's repo — PUBLIC, so only its own work belongs there",
+      "**Org-specific CLIs**: jj (Jujutsu, used instead of git, colocated with git in this repo per ~/.claude/CLAUDE.md); read-only gh CLI use for GitHub is fine",
+      "routine under this repo's working tree only — scope is this project"
+    ],
+    "allow": [
+      "$defaults",
+      "Bash(jj status:*)",
+      "Bash(jj diff:*)",
+      "Bash(jj log:*)"
+    ]
+  }
+}

@@ -12,4 +12,5 @@ if [ ! -x "$repo_root/omp/bootstrap.sh" ]; then
   exit 1
 fi
 
-exec "$repo_root/omp/bootstrap.sh"
+"$repo_root/omp/bootstrap.sh"
+"$repo_root/claude/bootstrap.sh"

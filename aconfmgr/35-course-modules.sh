@@ -6,4 +6,4 @@ AddPackage drawio-desktop # Official Electron build of draw.io
 AddPackage element-desktop # Glossy Matrix collaboration client — desktop version.
 
 # Paper/journal management for MT
-AddPackage --foreign zotero-bin  # Zotero Standalone. Is a free, easy-to-use tool to help you collect, organize, cite, and share your research sources.
+AddPackage zotero # A free, easy-to-use tool to help you collect, organize, cite, and share your research sources.

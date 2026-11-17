@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "restore_on_startup": "none",
   "agent_servers": {
     "omp": {
       "command": "omp",
@@ -148,6 +149,12 @@
     },
   },
   "languages": {
+    "Odin": {
+      "show_edit_predictions": false
+    },
+    "Python": {
+      "show_edit_predictions": false
+    },
     "LaTeX": {
       "show_edit_predictions": true,
       "formatter": {

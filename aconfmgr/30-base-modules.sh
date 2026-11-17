@@ -29,7 +29,6 @@ AddPackage keychain # A front-end to ssh-agent, allowing one long-running ssh-ag
 # Pacman Helper
 AddPackage paru # Feature packed AUR helper
 
-
 # Fonts
 AddPackage ttf-carlito # Google's Carlito font
 

@@ -1,6 +1,7 @@
 modelRoles:
   default: deepseek/deepseek-flash
   web: web/deepseek
+  judge: typesafe/jev-1.14.0
 symbolPreset: nerd
 composer:
   shape: pi

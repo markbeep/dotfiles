@@ -78,6 +78,7 @@ AddPackage hdparm                      # A shell utility for manipulating Linux 
 AddPackage hplip                       # Drivers for HP DeskJet, OfficeJet, Photosmart, Business Inkjet and some LaserJet
 AddPackage hwdetect                    # Hardware detection script with loading modules and mkinitcpio.conf
 AddPackage hwinfo                      # Hardware detection tool from openSUSE
+AddPackage imagemagick                 # An image viewing/manipulation program
 AddPackage inetutils                   # A collection of common network programs
 AddPackage inxi                        # Full featured CLI system information tool
 AddPackage iptables                    # Linux kernel packet control tool (using nft interface)
@@ -182,6 +183,7 @@ AddPackage vim                         # Vi Improved, a highly configurable, imp
 AddPackage wget                        # Network utility to retrieve files from the Web
 AddPackage which                       # A utility to show the full path of commands
 AddPackage wireplumber                 # Session / policy manager implementation for PipeWire
+AddPackage wl-clipboard                # Command-line copy/paste utilities for Wayland
 AddPackage wpa_supplicant              # A utility providing key negotiation for WPA wireless networks
 AddPackage xdg-user-dirs               # Manage user directories like ~/Desktop and ~/Music
 AddPackage xdg-utils                   # Command line tools that assist applications with a variety of desktop integration tasks
